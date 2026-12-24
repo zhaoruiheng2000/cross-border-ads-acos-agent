@@ -1,0 +1,14 @@
+flowchart LR
+  A[模拟SP/SD/SB/TikTok报表] --> B[C1-C8清洗\nPython/Pandas]
+  B --> C[SQLite指标库\nSQL视图]
+  B --> D[Python指标聚合]
+  C --> E[一致性校验]
+  D --> E
+  D --> F[7日基线+阈值\n异常识别]
+  F --> G[归因决策树\nACOS=CPC÷CVR÷AOV]
+  G --> H[否定词/增量机会\n建议草稿]
+  H --> I[日报/周报Agent\n离线模板/可选LLM]
+  H --> J[BI看板\n离线HTML+飞书字段设计]
+  I --> K[人工确认清单]
+  J --> K
+  K --> L[评测集与BadCase\n四项指标/AB复盘]

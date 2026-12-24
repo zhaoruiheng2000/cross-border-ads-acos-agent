@@ -1,0 +1,39 @@
+{
+  "label": "个人项目/模拟数据验证",
+  "seed": 20261224,
+  "date_range": [
+    "2026-12-01",
+    "2026-12-14"
+  ],
+  "days": 14,
+  "campaigns": 8,
+  "headers_cn": {
+    "date": "统计日期",
+    "platform": "平台",
+    "campaign_type": "推广类型",
+    "campaign_id": "活动编号",
+    "campaign_name": "活动名称",
+    "ad_group_id": "广告组编号",
+    "ad_group_name": "广告组名称",
+    "keyword": "关键词",
+    "search_term": "实际搜索词",
+    "match_type": "匹配方式",
+    "placement": "广告位",
+    "targeting": "定向类型",
+    "impressions": "曝光量",
+    "clicks": "点击量",
+    "spend": "花费(USD模拟)",
+    "orders": "广告订单数",
+    "sales": "广告销售额(USD模拟)",
+    "budget": "日预算(USD模拟)"
+  },
+  "injected_anomalies": {
+    "A1": "SP-02 12-10~12-12 CPC抬升+转化回落",
+    "A2": "SD-01 12-12 CTR骤降",
+    "A3": "SP-03 12-13 断货零订单",
+    "A4": "SP-02 高花费零转化搜索词",
+    "A5": "SP-02 高转化低曝光词",
+    "A6": "SP-01 12-11~12-14 预算触顶且ACOS健康",
+    "A7": "SB-02 12-13~12-14 竞品词抢占"
+  }
+}

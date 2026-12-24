@@ -1,0 +1,11 @@
+{
+  "generate_mock_data.py": 0.165,
+  "clean_reports.py": 1.123,
+  "run_sql.py": 0.904,
+  "analyze.py": 2.386,
+  "report_agent.py": 0.901,
+  "build_dashboard.py": 0.877,
+  "evaluate.py": 0.903,
+  "全流程总耗时秒": 7.26,
+  "数据声明": "个人项目/模拟数据验证"
+}
